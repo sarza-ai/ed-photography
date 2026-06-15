@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elaina Dae Photography | Cinematic Storytelling</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), url('https://picsum.photos/id/1015/2000/1200');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-black text-white overflow-x-hidden">
+    <!-- NAV -->
+    <nav class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-lg border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-8 py-6 flex justify-between items-center">
+            <div class="text-3xl font-light tracking-widest">ELAINA DAE</div>
+            <div class="flex gap-10 text-sm uppercase tracking-widest">
+                <a href="#work" class="hover:text-amber-300 transition">Work</a>
+                <a href="#about" class="hover:text-amber-300 transition">About</a>
+                <a href="#contact" class="hover:text-amber-300 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-bg min-h-screen flex items-center justify-center text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <h1 class="text-7xl md:text-8xl font-light tracking-tighter mb-6">Elaina Dae</h1>
+            <p class="text-3xl md:text-4xl text-amber-200 mb-12">Cinematic. Emotional. Timeless.</p>
+            <a href="#work" class="inline-block border border-white px-12 py-6 text-lg tracking-widest hover:bg-white hover:text-black transition">View the Work</a>
+        </div>
+    </section>
+
+    <!-- WORK / PORTFOLIO -->
+    <section id="work" class="py-24 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-6xl font-light text-center mb-20">Selected Works</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Replace these image URLs with real ones from her current site -->
+                <div class="group relative overflow-hidden rounded-3xl">
+                    <img src="https://picsum.photos/id/1015/800/1000" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="Portrait">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black p-8">
+                        <h3 class="text-3xl">Portraits</h3>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-3xl">
+                    <img src="https://picsum.photos/id/201/800/1000" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" alt="Weddings">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black p-8">
+                        <h3 class="text-3xl">Weddings &amp; Elopements</h3>
+                    </div>
+                </div>
+                <!-- Add more gallery items as needed -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24 bg-zinc-900">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-6xl font-light mb-12">About Elaina</h2>
+            <p class="text-xl leading-relaxed text-zinc-300">
+                With a passion for capturing raw emotion and timeless moments, Elaina Dae creates cinematic photographs that tell your unique story. 
+                Based in [Location], she specializes in weddings, portraits, and lifestyle sessions that feel both artistic and deeply personal.
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-32 bg-black">
+        <div class="max-w-2xl mx-auto text-center px-6">
+            <h2 class="text-6xl font-light mb-8">Let's Create Something Beautiful</h2>
+            <a href="mailto:hello@elainadaephotography.com" class="text-3xl underline decoration-amber-300 hover:text-amber-300">hello@elainadaephotography.com</a>
+            <div class="mt-12">
+                <a href="#" class="bg-white text-black px-10 py-6 rounded-full text-xl font-medium">Inquire About Your Session</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-sm text-zinc-500">
+        © 2026 Elaina Dae Photography. All Rights Reserved.
+    </footer>
+</body>
+</html>
